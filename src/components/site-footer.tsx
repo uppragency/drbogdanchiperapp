@@ -26,10 +26,10 @@ export async function SiteFooter() {
           <p className="max-w-xs text-sm leading-relaxed text-white/80">{t.footer.tagline}</p>
           <a href={SBC_URL} target="_blank" rel="noopener noreferrer" className="mt-2 block max-w-xs overflow-hidden rounded-[18px] transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2">
             <Image
-              src="/brand/supercadou-16x9.webp"
-              alt={tx("SuperBootCamp MentorMed 6.0, 21 până la 24 ianuarie 2027, Hotel Alpin, Poiana Brașov. Supercadou: 5 cadouri de la parteneri, ofertă valabilă 8 până la 26 decembrie. Rezervă-ți locul.", "SuperBootCamp MentorMed 6.0, 21 to 24 January 2027, Hotel Alpin, Poiana Brasov. Supergift: 5 gifts from our partners, offer valid 8 to 26 December. Reserve your seat.")}
-              width={1920}
-              height={1080}
+              src="/brand/sbc-2027-banner.webp"
+              alt={tx("SuperBootCamp MentorMed 6.0, 14 speakeri, 4 zile, 21 până la 24 ianuarie 2027, Hotel Alpin, Poiana Brașov. Rezervă-ți locul.", "SuperBootCamp MentorMed 6.0, 14 speakers, 4 days, 21 to 24 January 2027, Hotel Alpin, Poiana Brasov. Reserve your seat.")}
+              width={1200}
+              height={628}
               sizes="320px"
               className="h-auto w-full"
             />
